@@ -1,0 +1,42 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.neutral {
+  background: var(--color-surface-alt);
+  color: var(--color-text-soft);
+  box-shadow: inset 0 0 0 1px var(--color-border);
+}
+.info,
+.sky {
+  background: var(--color-sky-soft);
+  color: var(--color-sky-text);
+}
+.yellow {
+  background: var(--color-yellow-soft);
+  color: var(--color-primary);
+}
+.success {
+  background: var(--color-success-bg);
+  color: var(--color-success-text);
+}
+.warn {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-text);
+}
+.danger {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+.priority {
+  background: var(--color-accent);
+  color: #fff;
+  font-weight: 600;
+}

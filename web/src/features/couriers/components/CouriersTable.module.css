@@ -1,0 +1,24 @@
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+  padding: var(--space-8);
+}
+.actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.off td {
+  color: var(--color-text-muted);
+}
+.footer {
+  margin: 0;
+  padding: var(--space-3) var(--space-5);
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+}

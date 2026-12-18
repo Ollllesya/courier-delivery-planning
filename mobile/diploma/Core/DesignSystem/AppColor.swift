@@ -1,0 +1,27 @@
+import SwiftUI
+
+enum AppColor {
+    static let primary = Color("BrandPrimary")
+    static let tint = Color("BrandTint")
+    static let onAccent = Color("OnAccent")
+    static let onBright = Color("OnBright")
+    static let accent = Color("BrandAccent")
+    static let yellow = Color("BrandYellow")
+    static let yellowBackground = Color("BrandYellowBackground")
+    static let sky = Color("BrandSky")
+    static let skyBackground = Color("BrandSkyBackground")
+    static let skyText = Color("BrandSkyText")
+    static let success = Color("BrandSuccess")
+    static let successBackground = Color("BrandSuccessBackground")
+    static let danger = Color("BrandDanger")
+    static let dangerBackground = Color("BrandDangerBackground")
+    static let priority = Color("BrandPriority")
+    static let priorityBackground = Color("BrandPriorityBackground")
+    static let textPrimary = Color("TextPrimary")
+    static let textSecondary = Color("TextSecondary")
+    static let screenBackground = Color("ScreenBackground")
+    static let surface = Color("Surface")
+    static let surfaceAlt = Color("SurfaceAlt")
+    static let separator = Color("Divider")
+    static let borderStrong = Color("BorderStrong")
+}

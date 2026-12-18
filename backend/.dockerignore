@@ -1,0 +1,11 @@
+.env
+.git
+.venv
+__pycache__
+tests
+.mypy_cache
+.ruff_cache
+.pytest_cache
+.vscode
+data
+docs

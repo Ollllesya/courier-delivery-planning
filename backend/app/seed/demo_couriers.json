@@ -1,0 +1,182 @@
+[
+ {
+  "fullName": "Марія Коваленко",
+  "phone": "+380672145510",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Шевченко Олексій Іванович",
+  "phone": "+380979560295",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Бойко Максим Васильович",
+  "phone": "+380634256710",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Андрій Шевчук",
+  "phone": "+380503880247",
+  "type": "car",
+  "availableToday": false
+ },
+ {
+  "fullName": "Кравченко Сергій Петрович",
+  "phone": "+380934676176",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Мельник Іван Сергійович",
+  "phone": "+380974273493",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Олійник Богдан Олегович",
+  "phone": "+380992774444",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Шевчук Артем Олексійович",
+  "phone": "+380637496190",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Поліщук Володимир Миколайович",
+  "phone": "+380998047474",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Бондаренко Тарас Михайлович",
+  "phone": "+380666369706",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Мороз Олег Андрійович",
+  "phone": "+380663836548",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Лисенко Юрій Іванович",
+  "phone": "+380977593781",
+  "type": "car",
+  "availableToday": true
+ },
+ {
+  "fullName": "Петренко Назар Васильович",
+  "phone": "+380678482884",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Савченко Роман Юрійович",
+  "phone": "+380661432125",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Гриценко Віктор Петрович",
+  "phone": "+380667548104",
+  "type": "bike",
+  "availableToday": false
+ },
+ {
+  "fullName": "Яковенко Андрій Сергійович",
+  "phone": "+380506292693",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Руденко Олексій Олегович",
+  "phone": "+380975936530",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Павленко Максим Олексійович",
+  "phone": "+380993255739",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Козак Дмитро Миколайович",
+  "phone": "+380974768126",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Романюк Сергій Михайлович",
+  "phone": "+380639508204",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Федоренко Іван Андрійович",
+  "phone": "+380634956474",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Захарченко Богдан Іванович",
+  "phone": "+380974958834",
+  "type": "bike",
+  "availableToday": true
+ },
+ {
+  "fullName": "Левченко Артем Васильович",
+  "phone": "+380978875090",
+  "type": "walk",
+  "availableToday": false
+ },
+ {
+  "fullName": "Марченко Володимир Юрійович",
+  "phone": "+380636154841",
+  "type": "walk",
+  "availableToday": true
+ },
+ {
+  "fullName": "Дяченко Тарас Петрович",
+  "phone": "+380661859519",
+  "type": "walk",
+  "availableToday": true
+ },
+ {
+  "fullName": "Король Олег Сергійович",
+  "phone": "+380631495041",
+  "type": "walk",
+  "availableToday": true
+ },
+ {
+  "fullName": "Іваненко Юрій Олегович",
+  "phone": "+380507590731",
+  "type": "walk",
+  "availableToday": true
+ },
+ {
+  "fullName": "Тарасенко Назар Олексійович",
+  "phone": "+380663729977",
+  "type": "walk",
+  "availableToday": false
+ },
+ {
+  "fullName": "Сидоренко Роман Миколайович",
+  "phone": "+380634827308",
+  "type": "walk",
+  "availableToday": true
+ },
+ {
+  "fullName": "Гончар Віктор Михайлович",
+  "phone": "+380638576714",
+  "type": "walk",
+  "availableToday": true
+ }
+]

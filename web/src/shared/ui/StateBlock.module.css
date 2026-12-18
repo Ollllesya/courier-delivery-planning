@@ -1,0 +1,19 @@
+.block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+  color: var(--color-text-muted);
+}
+.block strong {
+  color: var(--color-text);
+  font-size: 16px;
+}
+.block p {
+  margin: 0;
+}
+.error strong {
+  color: var(--color-danger);
+}

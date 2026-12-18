@@ -1,0 +1,23 @@
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+.body {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  height: 100%;
+  min-height: 520px;
+}
+.label {
+  position: absolute;
+  left: var(--space-4);
+  top: var(--space-4);
+  z-index: 4;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  font-size: 13px;
+  font-weight: 700;
+}

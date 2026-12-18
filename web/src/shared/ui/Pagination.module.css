@@ -1,0 +1,21 @@
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 60px;
+  padding: var(--space-3) var(--space-5);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+}
+.controls {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.controls button {
+  border-color: var(--color-border-strong);
+}

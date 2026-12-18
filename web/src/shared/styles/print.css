@@ -1,0 +1,11 @@
+@media print {
+  body {
+    background: #fff;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-break {
+    break-after: page;
+  }
+}

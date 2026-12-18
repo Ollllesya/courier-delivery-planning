@@ -1,0 +1,28 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-sky);
+  color: var(--color-primary);
+}
+.car {
+  background: var(--color-primary);
+  color: #fff;
+}
+.bike {
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+.walk {
+  background: var(--color-sky);
+  color: var(--color-primary);
+}

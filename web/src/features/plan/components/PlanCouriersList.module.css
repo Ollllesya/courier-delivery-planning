@@ -1,0 +1,116 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  align-content: start;
+  max-height: 560px;
+  margin: 0;
+  padding: 3px;
+  overflow-y: auto;
+  list-style: none;
+}
+.cell {
+  min-width: 0;
+}
+.card {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 52px;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 80px;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+}
+.card:hover {
+  background: var(--color-surface-alt);
+}
+.selected,
+.selected:hover {
+  box-shadow: 0 0 0 3px var(--color-primary);
+}
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 800;
+}
+.car {
+  background: var(--color-primary);
+  color: #fff;
+}
+.bike {
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+.walk {
+  background: var(--color-sky);
+  color: var(--color-primary);
+}
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.name,
+.meta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.name {
+  font-size: 14px;
+  font-weight: 700;
+}
+.meta {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.ring {
+  position: relative;
+  display: block;
+  width: 52px;
+  height: 52px;
+}
+.ringTrack {
+  fill: none;
+  stroke: var(--color-border);
+  stroke-width: 6;
+}
+.ringValue {
+  fill: none;
+  stroke: var(--color-success);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.ringText {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1500px) {
+  .list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 1100px) {
+  .list {
+    max-height: none;
+  }
+}

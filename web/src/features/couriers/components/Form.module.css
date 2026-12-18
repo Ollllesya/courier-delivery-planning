@@ -1,0 +1,10 @@
+.form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+}
+.mapBox {
+  display: flex;
+  height: 260px;
+  margin-top: var(--space-3);
+}

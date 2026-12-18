@@ -1,0 +1,360 @@
+{
+  "date": "2026-10-07",
+  "courier": {
+    "id": "courier-1",
+    "fullName": "Марія Коваленко",
+    "phone": "+380672145510",
+    "type": "car"
+  },
+  "depot": {
+    "name": "Сортувальний центр «Київ-Центр»",
+    "coordinate": {
+      "lat": 50.4501,
+      "lng": 30.5234
+    }
+  },
+  "shiftStart": "09:00",
+  "shiftEnd": "18:00",
+  "trips": [
+    {
+      "id": "trip-1",
+      "number": 1,
+      "stops": [
+        {
+          "id": "trip-1-stop-1",
+          "order": 1,
+          "parcel": {
+            "id": "20481",
+            "address": "вул. Хрещатик, 22",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4472,
+              "lng": 30.5225
+            },
+            "weightKg": 3.5,
+            "priority": "medium",
+            "status": "delivered",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 40,
+              "width": 30,
+              "height": 20
+            }
+          }
+        },
+        {
+          "id": "trip-1-stop-2",
+          "order": 2,
+          "parcel": {
+            "id": "20482",
+            "address": "бул. Лесі Українки, 26",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4258,
+              "lng": 30.5382
+            },
+            "weightKg": 12.0,
+            "priority": "high",
+            "status": "delivered",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 60,
+              "width": 40,
+              "height": 30
+            }
+          }
+        },
+        {
+          "id": "trip-1-stop-3",
+          "order": 3,
+          "parcel": {
+            "id": "20483",
+            "address": "вул. Антоновича, 50",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4256,
+              "lng": 30.5171
+            },
+            "weightKg": 1.2,
+            "priority": "medium",
+            "status": "delivered",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 30,
+              "width": 20,
+              "height": 10
+            }
+          }
+        },
+        {
+          "id": "trip-1-stop-4",
+          "order": 4,
+          "parcel": {
+            "id": "20484",
+            "address": "вул. Жилянська, 118",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4338,
+              "lng": 30.5035
+            },
+            "weightKg": 6.8,
+            "priority": "medium",
+            "status": "failed",
+            "failureReason": "recipientAbsent",
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 50,
+              "width": 40,
+              "height": 30
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "trip-2",
+      "number": 2,
+      "stops": [
+        {
+          "id": "trip-2-stop-1",
+          "order": 1,
+          "parcel": {
+            "id": "20485",
+            "address": "вул. Саксаганського, 41",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4377,
+              "lng": 30.507
+            },
+            "weightKg": 22.0,
+            "priority": "medium",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 80,
+              "width": 60,
+              "height": 40
+            }
+          }
+        },
+        {
+          "id": "trip-2-stop-2",
+          "order": 2,
+          "parcel": {
+            "id": "20486",
+            "address": "вул. Велика Васильківська, 72",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4372,
+              "lng": 30.517
+            },
+            "weightKg": 4.4,
+            "priority": "high",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 40,
+              "width": 30,
+              "height": 25
+            }
+          }
+        },
+        {
+          "id": "trip-2-stop-3",
+          "order": 3,
+          "parcel": {
+            "id": "20487",
+            "address": "просп. Перемоги, 67",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4549,
+              "lng": 30.4466
+            },
+            "weightKg": 8.1,
+            "priority": "medium",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 55,
+              "width": 40,
+              "height": 35
+            }
+          }
+        },
+        {
+          "id": "trip-2-stop-4",
+          "order": 4,
+          "parcel": {
+            "id": "20488",
+            "address": "вул. Пушкінська, 28",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4458,
+              "lng": 30.514
+            },
+            "weightKg": 0.9,
+            "priority": "medium",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 25,
+              "width": 20,
+              "height": 10
+            }
+          }
+        },
+        {
+          "id": "trip-2-stop-5",
+          "order": 5,
+          "parcel": {
+            "id": "20489",
+            "address": "вул. Михайлівська, 16",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4521,
+              "lng": 30.5185
+            },
+            "weightKg": 15.3,
+            "priority": "medium",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 70,
+              "width": 50,
+              "height": 40
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "trip-3",
+      "number": 3,
+      "stops": [
+        {
+          "id": "trip-3-stop-1",
+          "order": 1,
+          "parcel": {
+            "id": "20490",
+            "address": "вул. Борщагівська, 145",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4489,
+              "lng": 30.429
+            },
+            "weightKg": 2.7,
+            "priority": "medium",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 35,
+              "width": 25,
+              "height": 20
+            }
+          }
+        },
+        {
+          "id": "trip-3-stop-2",
+          "order": 2,
+          "parcel": {
+            "id": "20491",
+            "address": "вул. Богдана Хмельницького, 44",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4443,
+              "lng": 30.5088
+            },
+            "weightKg": 9.6,
+            "priority": "medium",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 60,
+              "width": 45,
+              "height": 30
+            }
+          }
+        },
+        {
+          "id": "trip-3-stop-3",
+          "order": 3,
+          "parcel": {
+            "id": "20492",
+            "address": "вул. Володимирська, 49",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.4468,
+              "lng": 30.5152
+            },
+            "weightKg": 5.0,
+            "priority": "medium",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 45,
+              "width": 35,
+              "height": 25
+            }
+          }
+        },
+        {
+          "id": "trip-3-stop-4",
+          "order": 4,
+          "parcel": {
+            "id": "20493",
+            "address": "вул. Січових Стрільців, 60",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.456,
+              "lng": 30.5
+            },
+            "weightKg": 18.2,
+            "priority": "high",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 75,
+              "width": 55,
+              "height": 40
+            }
+          }
+        },
+        {
+          "id": "trip-3-stop-5",
+          "order": 5,
+          "parcel": {
+            "id": "20494",
+            "address": "вул. Дегтярівська, 33",
+            "city": "Київ",
+            "coordinate": {
+              "lat": 50.456,
+              "lng": 30.472
+            },
+            "weightKg": 3.3,
+            "priority": "medium",
+            "status": "assigned",
+            "failureReason": null,
+            "failureComment": null,
+            "dimensionsCm": {
+              "length": 30,
+              "width": 30,
+              "height": 20
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+import '@testing-library/jest-dom/vitest';
+
+const originalWarn = console.warn;
+console.warn = (...args) => {
+  if (String(args[0]).includes('React Router Future Flag Warning')) return;
+  originalWarn(...args);
+};

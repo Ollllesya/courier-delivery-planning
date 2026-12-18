@@ -1,0 +1,56 @@
+[
+  {
+    "type": "walk",
+    "speedKmh": 5,
+    "maxParcelWeightKg": 5,
+    "maxParcelDimsCm": {
+      "length": 40,
+      "width": 30,
+      "height": 30
+    },
+    "tripMaxWeightKg": 10,
+    "tripMaxVolumeL": 40,
+    "maxLegMinutes": 25,
+    "loadMinutes": 5,
+    "serviceMinutes": 3,
+    "detourFactor": 1.2,
+    "costPerCourier": 200,
+    "costPerHour": 120
+  },
+  {
+    "type": "bike",
+    "speedKmh": 15,
+    "maxParcelWeightKg": 10,
+    "maxParcelDimsCm": {
+      "length": 60,
+      "width": 40,
+      "height": 40
+    },
+    "tripMaxWeightKg": 20,
+    "tripMaxVolumeL": 80,
+    "maxLegMinutes": 25,
+    "loadMinutes": 8,
+    "serviceMinutes": 3,
+    "detourFactor": 1.25,
+    "costPerCourier": 250,
+    "costPerHour": 140
+  },
+  {
+    "type": "car",
+    "speedKmh": 25,
+    "maxParcelWeightKg": 50,
+    "maxParcelDimsCm": {
+      "length": 120,
+      "width": 80,
+      "height": 60
+    },
+    "tripMaxWeightKg": 100,
+    "tripMaxVolumeL": 400,
+    "maxLegMinutes": 40,
+    "loadMinutes": 15,
+    "serviceMinutes": 6,
+    "detourFactor": 1.4,
+    "costPerCourier": 400,
+    "costPerHour": 200
+  }
+]

@@ -1,0 +1,35 @@
+.body {
+  position: relative;
+  display: flex;
+  height: 100%;
+  min-height: 480px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+}
+.label {
+  position: absolute;
+  left: var(--space-4);
+  top: var(--space-4);
+  z-index: 4;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  max-width: calc(100% - 32px);
+  padding: 8px 14px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.label strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 700;
+}
+.label span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
